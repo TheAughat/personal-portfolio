@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/personal-portfolio/static/css/main.7abb4789.css",
-    "main.js": "/personal-portfolio/static/js/main.040ddd41.js",
+    "main.js": "/personal-portfolio/static/js/main.afc672a7.js",
     "static/js/787.91619046.chunk.js": "/personal-portfolio/static/js/787.91619046.chunk.js",
     "static/media/DanielICISReference.pdf": "/personal-portfolio/static/media/DanielICISReference.443d36218ec364af052a.pdf",
     "static/media/battleship_ubisoft.jpg": "/personal-portfolio/static/media/battleship_ubisoft.c1af2534f198ccc4896f.jpg",
@@ -13,7 +13,7 @@
     "static/media/mars.png": "/personal-portfolio/static/media/mars.f2a5754520e5ee450aa3.png",
     "static/media/portfolio_image.JPG": "/personal-portfolio/static/media/portfolio_image.3c52c5831e4f7c86d143.JPG",
     "static/media/gridgames_image.JPG": "/personal-portfolio/static/media/gridgames_image.c51ad7044fa1eeef66dd.JPG",
-    "static/media/DanielCV.pdf": "/personal-portfolio/static/media/DanielCV.edc80f3aaa3656882e9c.pdf",
+    "static/media/DanielCV.pdf": "/personal-portfolio/static/media/DanielCV.d9b3020a16d6264a54cb.pdf",
     "static/media/mercury.png": "/personal-portfolio/static/media/mercury.7843c1ce22331617b6e7.png",
     "static/media/neptune.png": "/personal-portfolio/static/media/neptune.a283e3f8934327031b2b.png",
     "static/media/profile-picture.jpg": "/personal-portfolio/static/media/profile-picture.7a9cb34a8a5591079480.jpg",
@@ -49,11 +49,11 @@
     "static/media/javascript.png": "/personal-portfolio/static/media/javascript.e90bb68d1b9ccc556f91.png",
     "index.html": "/personal-portfolio/index.html",
     "main.7abb4789.css.map": "/personal-portfolio/static/css/main.7abb4789.css.map",
-    "main.040ddd41.js.map": "/personal-portfolio/static/js/main.040ddd41.js.map",
+    "main.afc672a7.js.map": "/personal-portfolio/static/js/main.afc672a7.js.map",
     "787.91619046.chunk.js.map": "/personal-portfolio/static/js/787.91619046.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.7abb4789.css",
-    "static/js/main.040ddd41.js"
+    "static/js/main.afc672a7.js"
   ]
 }
