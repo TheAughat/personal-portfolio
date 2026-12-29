@@ -36,17 +36,28 @@ function About() {
 
     const sentences = [
         "Hello there!",
-        "I'm a Computer Science graduate who's greatly interested in the future of AI and software " +
-        "and how they continue to develop and evolve with time.",
-        "I graduated from Brunel University at the top of my class with a 98% GPA.",
-        "I'm keen to learn new tools and technologies, and love working with anything at the heart of computer " + 
-        "science. I'm looking forward to the technological singularity and hope to play a part in bringing it " +
-        "about safely and responsibly.",
-        "I currently work as a Software Engineer at Nomura International plc in London, and have considerable internship experience " +
-        "under my belt.",
-        "My hobbies include reading science-fiction novels, digital illustration, games development, and following the latest trends in " +
-        "sci-tech spheres like AI & physics research, BCIs, fusion, gene editing, transhumanism, and space exploration.",
+        "I'm a Masters student in NeuroAI and Intelligent Systems at the University of Cambridge. I'm greatly interested in the future of AI and the brain " + 
+        "and how humanity's understanding of intelligence shapes the world in the near future.",
+        "I previously worked as a software engineer at Nomura, an international investment bank, and graduated first in my cohort for my Bachelors in Computer " + 
+        "Science at Brunel University in London.",
+        "I'm keen to learn new tools and technologies, and love working with anything at the heart of intelligent systems. I'm looking forward to the technological " + 
+        "singularity and hope to play a part in bringing it about safely and responsibly.",
+        "My hobbies include reading science-fiction novels, digital illustration, games development, and following the latest trends in sci-tech spheres like " + 
+        "AI & physics research, BCIs, fusion, gene editing, transhumanism, and space exploration.",
     ];
+    // const sentences = [
+    //     "Hello there!",
+    //     "I'm a Computer Science graduate who's greatly interested in the future of AI and software " +
+    //     "and how they continue to develop and evolve with time.",
+    //     "I graduated from Brunel University at the top of my class with a 98% GPA.",
+    //     "I'm keen to learn new tools and technologies, and love working with anything at the heart of computer " + 
+    //     "science. I'm looking forward to the technological singularity and hope to play a part in bringing it " +
+    //     "about safely and responsibly.",
+    //     "I currently work as a Software Engineer at Nomura International plc in London, and have considerable internship experience " +
+    //     "under my belt.",
+    //     "My hobbies include reading science-fiction novels, digital illustration, games development, and following the latest trends in " +
+    //     "sci-tech spheres like AI & physics research, BCIs, fusion, gene editing, transhumanism, and space exploration.",
+    // ];
 
     // const keySkills = [
     //     {prefix: 'Languages & Scripting: ', body: 'Java, JavaScript, Python, C++, HTML & CSS, Shell/Bash.'},
